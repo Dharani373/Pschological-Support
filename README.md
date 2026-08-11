@@ -145,22 +145,14 @@ Techniques:
 
 ##  Screenshots
 
-###  Home Dashboard
-![Home Dashboard](Screenshots/home.png)
-
-###  AI Emotional Support Chat
-![AI Chat](Screenshots/ai_support.png)
-
-###  Stress Assessment History
-![Stress History](Screenshots/stress_history.png)
-
-###  Professional Mental Health Support
-![Professional Help](Screenshots/get_help.png)
-
-###  Wellness Resources
-![Wellness Resources](Screenshots/resources1.png)
-![Wellness Resources](Screenshots/resources2.png)
-
+| Feature | Screenshot |
+|---|---|
+| **Home Dashboard** | <img src="Screenshots/home.png" alt="Home Dashboard" width="600"> |
+| **AI Emotional Support Chat** | <img src="Screenshots/ai_support.png" alt="AI Emotional Support Chat" width="600"> |
+| **Stress Assessment History** | <img src="Screenshots/stress_history.png" alt="Stress Assessment History" width="600"> |
+| **Professional Mental Health Support** | <img src="Screenshots/get_help.png" alt="Professional Mental Health Support" width="600"> |
+| **Wellness Resources** | <img src="Screenshots/resources1.png" alt="Wellness Resources" width="600"> |
+| **Wellness Resources** | <img src="Screenshots/resources2.png" alt="Wellness Resources" width="600"> |
 ---
 
 ##  Advantages
